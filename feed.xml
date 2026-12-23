@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>补传单集</title>
+    <link>https://dunnodunnodunno.github.io/xhs-ep31/</link>
+    <atom:link href="https://dunnodunnodunno.github.io/xhs-ep31/feed.xml" rel="self" type="application/rss+xml" />
+    <description>临时单集补传</description>
+    <language>zh-cn</language>
+    <itunes:author>ikay</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://dunnodunnodunno.github.io/xhs-ep31/logo.png" />
+    <image>
+      <url>https://dunnodunnodunno.github.io/xhs-ep31/logo.png</url>
+      <title>补传单集</title>
+      <link>https://dunnodunnodunno.github.io/xhs-ep31/</link>
+    </image>
+
+    <item>
+      <title>你醒了，现在是2005年。五月天还在跑校演，陈绮贞签售可以排两遍，《康熙来了》还没有变成青春。</title>
+      <link>https://dunnodunnodunno.github.io/xhs-ep31/</link>
+      <guid isPermaLink="false">xhs-ep31-dunnodunnodunno-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 14:03:07 +0800</pubDate>
+
+      <enclosure url="https://github.com/dunnodunnodunno/xhs-ep31/releases/download/release-1/ep31-re.m4a"
+                 length="66185745"
+                 type="audio/mp4" />
+
+      <itunes:image href="https://dunnodunnodunno.github.io/xhs-ep31/logo.png" />
+
+      <description><![CDATA[
+后来才发现，我们怀念的，是那个真实、鲜活、没有那么多安全答案的时候。还有那个时候的我们。
+
+——
+
+当共同经历大S离世的伤痛，小S时隔多年重新现身大陆社交平台。原来，我们一直没有真正离开过《康熙来了》。
+
+当五月天与陈绮贞台北大巨蛋再合体，《吉他手》被年轻歌迷误以为是新歌。原来，我们真的已经和一个时代隔着二十年。
+
+于是，这一期，我们决定打开属于自己的时光机。聊聊那个还有唱片行，追星不用抢票，守着广播接收跨海信号的年代。
+
+也聊聊为什么长大以后，我们越来越爱大小S，越来越怀念「康熙」，越来越感谢那个曾经塑造过我们的台娱黄金时代。
+
+欢迎和我们一起，把时间调回2005。
+
+🪄
+
+00:37 在2026，窦文涛对谈Papi被“审判”，同行常规群访被骂“这也算记者”，自己习惯疯狂叠甲……
+
+07:02 缘起怀念，落在代沟。我们终于发现自己也成了“上一代人”T T
+
+12:38 时光机启动！那一年，陈绮贞遇冷，五月天迟到，少女她却垂直入坑～
+
+19:06 永远的2005：南方小城的古早追星实录，成长于台娱鼎盛期真是太幸运了!
+
+25:56 当年觉得很普通的日子，都回不去了。以前觉得理所当然，现在才知那叫“时代红利”。
+
+32:55 MP3&FM；诺基亚&索尼爱立信；周杰伦&动感地带——那个没有算法，却有共同记忆的年代。
+
+37:21 高中凌晨三点call in 台湾电台，就为跟玛莎说一句生日快乐，竟是被篡改过的记忆？！
+
+44:06 二十年前仿佛上辈子的事。年轻同事跟进李静戴军热点时：“《阿莲》是什么？”
+
+46:06 小苒录《花花万物》，当面”拷问”小S与范玮琪的友情，片段被S发上IG。
+
+48:43 无解的遗憾：在大小S、范晓萱、阿雅四姐妹专访前“临阵脱逃”的故事。
+
+53:36 世界纷纷扰扰喧喧闹闹，为什么我们如此坚定地站徐熙媛徐熙娣？
+
+01:04:16 关于康熙，关于我们到底在怀念什么，静静写了一段话，在这里读给大家听。
+
+温馨提示：收听时如频繁出现“对对对，就是这样”的强烈共鸣，属正常现象，建议转发给那个懂你的老伙计。
+
+
+
+本期音乐：
+
+朴树《New Boy》
+
+ASOS《十分钟的恋爱》
+      ]]></description>
+
+      <itunes:summary><![CDATA[
+后来才发现，我们怀念的，是那个真实、鲜活、没有那么多安全答案的时候。还有那个时候的我们。
+      ]]></itunes:summary>
+
+    </item>
+  </channel>
+</rss>
