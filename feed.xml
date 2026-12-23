@@ -3,17 +3,21 @@
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>补传单集</title>
+    <title>夏日女朋友</title>
     <link>https://dunnodunnodunno.github.io/xhs-ep31/</link>
-    <atom:link href="https://dunnodunnodunno.github.io/xhs-ep31/feed.xml" rel="self" type="application/rss+xml" />
-    <description>临时单集补传</description>
+    <atom:link href="https://cdn.jsdelivr.net/gh/dunnodunnodunno/xhs-ep31@main/feed.xml" rel="self" type="application/rss+xml" />
+    <description>夏日女朋友</description>
     <language>zh-cn</language>
-    <itunes:author>ikay</itunes:author>
+    <itunes:author>夏日女朋友</itunes:author>
+    <itunes:owner>
+      <itunes:name>夏日女朋友</itunes:name>
+    </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://dunnodunnodunno.github.io/xhs-ep31/logo.png" />
+    <itunes:category text="Society &amp; Culture" />
+    <itunes:image href="https://cdn.jsdelivr.net/gh/dunnodunnodunno/xhs-ep31@main/logo.png" />
     <image>
-      <url>https://dunnodunnodunno.github.io/xhs-ep31/logo.png</url>
-      <title>补传单集</title>
+      <url>https://cdn.jsdelivr.net/gh/dunnodunnodunno/xhs-ep31@main/logo.png</url>
+      <title>夏日女朋友</title>
       <link>https://dunnodunnodunno.github.io/xhs-ep31/</link>
     </image>
 
@@ -22,12 +26,13 @@
       <link>https://dunnodunnodunno.github.io/xhs-ep31/</link>
       <guid isPermaLink="false">xhs-ep31-dunnodunnodunno-20261223</guid>
       <pubDate>Wed, 23 Dec 2026 14:03:07 +0800</pubDate>
+      <itunes:duration>01:10:00</itunes:duration>
 
-      <enclosure url="https://github.com/dunnodunnodunno/xhs-ep31/releases/download/release-1/ep31-re.m4a"
+      <enclosure url="https://gh-proxy.com/https://github.com/dunnodunnodunno/xhs-ep31/releases/download/release-1/ep31-re.m4a"
                  length="66185745"
                  type="audio/mp4" />
 
-      <itunes:image href="https://dunnodunnodunno.github.io/xhs-ep31/logo.png" />
+      <itunes:image href="https://cdn.jsdelivr.net/gh/dunnodunnodunno/xhs-ep31@main/logo.png" />
 
       <description><![CDATA[
 后来才发现，我们怀念的，是那个真实、鲜活、没有那么多安全答案的时候。还有那个时候的我们。
